@@ -1,0 +1,117 @@
+{
+  "schema": "attempt-complete-pack/v1",
+  "producer": {
+    "crate": "attempt-complete",
+    "version": "0.1.0"
+  },
+  "window": "WIN-QM-PUBLISH-RACE-0230",
+  "issued_at_ns": 1798776390941671861,
+  "max_gap_ns": 600000000000000000,
+  "cadence_source": "DECLARED",
+  "pin": {
+    "kind": "PREREG-PIN",
+    "ref": "qm-race-prereg-1ad65fda+rate-model-v2",
+    "record_sha256": "6be5bf66d325404c7e34942516d2820fc2f53078b99f57be6b51a56ef824125e",
+    "seq": 0,
+    "ts_ns": 1798770042000000000,
+    "artifact_sha256": "15b783884deab44d4515ef4d7082b11d94a755e866dcf38f38d34f48ab382e59"
+  },
+  "seal": {
+    "kind": "SEAL",
+    "ref": "state.tape.jsonl#seq=172",
+    "record_sha256": "36a3b584a09a7b40d3ee2548e6fc26d26ecacfa327a4b61f911ad24dcf9de53f",
+    "seq": 6,
+    "ts_ns": 1798770851865304000,
+    "artifact_sha256": "13614aec8686503bea2ec60be49ecd41e2f5c989b4a82a84404bf4f40f75891a"
+  },
+  "ledger": {
+    "head_record_sha256": "36a3b584a09a7b40d3ee2548e6fc26d26ecacfa327a4b61f911ad24dcf9de53f",
+    "head_seq": 6,
+    "records": 7,
+    "sha256": "74f53ffeff64ac66681db842b232060d5560bda860e4bb890842dd7518fc6dce"
+  },
+  "attempts": [
+    {
+      "attempt_id": "shot-1",
+      "evidence": [
+        {
+          "ref": "state.tape.jsonl#seq=172",
+          "sha256": "13614aec8686503bea2ec60be49ecd41e2f5c989b4a82a84404bf4f40f75891a"
+        }
+      ],
+      "outcome": "FAILED",
+      "record_sha256": "63159a364aec2c472aa44f3ca8b08f3c389e61d6e36771528ff1c51033ead692",
+      "seq": 1,
+      "started_at_ns": 1798770634000000000,
+      "time_src": "DERIVED"
+    },
+    {
+      "attempt_id": "shot-2",
+      "evidence": [
+        {
+          "ref": "state.tape.jsonl#seq=172",
+          "sha256": "13614aec8686503bea2ec60be49ecd41e2f5c989b4a82a84404bf4f40f75891a"
+        }
+      ],
+      "outcome": "FAILED",
+      "record_sha256": "ef94f7262da3fd93bccf4d9225e1e07b31674e4f8cadbe4eecf142fd2ee670ac",
+      "seq": 2,
+      "started_at_ns": 1798770637000000000,
+      "time_src": "DERIVED"
+    },
+    {
+      "attempt_id": "shot-3",
+      "evidence": [
+        {
+          "ref": "state.tape.jsonl#seq=172",
+          "sha256": "13614aec8686503bea2ec60be49ecd41e2f5c989b4a82a84404bf4f40f75891a"
+        }
+      ],
+      "outcome": "FAILED",
+      "record_sha256": "94b950f9161bb911a231a275dd12a4fb6fd92fdab86dbee09d6aa460fc1ebf39",
+      "seq": 3,
+      "started_at_ns": 1798770639000000000,
+      "time_src": "DERIVED"
+    },
+    {
+      "attempt_id": "shot-4",
+      "evidence": [
+        {
+          "ref": "state.tape.jsonl#seq=172",
+          "sha256": "13614aec8686503bea2ec60be49ecd41e2f5c989b4a82a84404bf4f40f75891a"
+        }
+      ],
+      "outcome": "FAILED",
+      "record_sha256": "e193af63df20dba3ef4f7c0472d15907de0b88aeb935a8ca4f67741f3ef922d3",
+      "seq": 4,
+      "started_at_ns": 1798770641000000000,
+      "time_src": "DERIVED"
+    },
+    {
+      "attempt_id": "shot-5",
+      "evidence": [
+        {
+          "ref": "state.tape.jsonl#seq=172",
+          "sha256": "13614aec8686503bea2ec60be49ecd41e2f5c989b4a82a84404bf4f40f75891a"
+        },
+        {
+          "ref": "crates.io-quilt-mhs-1ad65fda",
+          "sha256": "d2bf4e0f73bc9ec84cfe9ead6f0dea041e70bfd19a39d5060005e4491dc1cb2a"
+        }
+      ],
+      "outcome": "OK",
+      "record_sha256": "805e4f228c4e2da2b758a26bceec8b9f061a12dd1de600569a308b0f11b389f1",
+      "seq": 5,
+      "started_at_ns": 1798770642000000000,
+      "time_src": "MEASURED"
+    }
+  ],
+  "counts": {
+    "total": 5,
+    "ok": 1,
+    "failed": 4,
+    "aborted": 0,
+    "timeout": 0
+  },
+  "verdict": "PACK-EMITTED"
+}
